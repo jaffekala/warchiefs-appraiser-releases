@@ -1,3 +1,112 @@
+## 1.3.0 (2026-12-25)
+
+### Currency tab
+
+- Added a Currency tab to the main window. It shows the prices of Currency Exchange items in Divine, Chaos and Exalted Orbs, as averages of the last full hour.
+- Added a list for your own items on the "Prices" page, next to the most traded ones. Type an item's name to add it.
+- Added a "Pairs and flips" page. Pick two items to see how much you get for one in the other, directly or through a third item.
+- Added a list of flips that shows the profit, gold fees and trade volume of each one.
+- The exchange rate button at the top of the price check now opens these prices, instead of a list of Divine Orb fractions.
+
+### Price check
+
+- Items on the Currency Exchange now show their exchange prices of the last full hour, instead of player listings from the trade site.
+- Rare items now start with the mods ticked that top players have together on one item. This doesn't include jewels.
+- Added a "Ticked mods" setting on the Price check tab, which replaces "Default all filters to enabled". Pick which mods are ticked when a price check opens.
+- Added a line below the mods that shows how many rares of top players have all the ticked mods.
+- Added a "Runes" window that replaces the old rune editor. Click a rune to see the item's price with it, search runes by name or effect, or see the runes that top players use most.
+- Added a "Quality" window that replaces the old catalyst editor. Click a catalyst to see the item's price with it.
+- Added lists of the mods that Bloodvials and desecration bones can give to each item type, and how many top players' items have each mod.
+- Listings can now be sorted by every column except the seller. Click a column title to sort, and click it again to reverse the order.
+- Added a "?" button at the top of the price check. Click it to see what to click first in the window.
+- Listings now fade out and the Search button lights up when you change a filter, instead of the listings disappearing at once.
+- Added a message that suggests unticking a mod when a search finds few or no items.
+- Price checks now always search for instant buyouts.
+- "Not Corrupted" is now a row under "More filters", instead of a button above the mods. Corrupted items have a "Corrupted" row instead.
+- The value of an item's runes is now written out with the price of the runes and the cost of the Orb of Extraction, instead of a row of icons.
+- Unknown items and mods are now looked up in the trade site's item list automatically, instead of with a button.
+- The circle on the "Rate limiting" button is now green, turns orange at 75% and turns red when a limit is full.
+- Removed the "Instant" menu above the listings, and its default settings for sellers, listing time, league and currency.
+- Removed the saved runes that the app put into empty sockets.
+- Removed the colored dots that showed whether a seller is online.
+
+### Top players panel
+
+- The top players panel now uses the gear of 4,507 top players instead of 3,813.
+- Prefixes and suffixes are now in separate lists.
+- The ascendancies that use a mod now open in a window next to the panel. Click a base type or a unique to see its ascendancies too.
+- Added a "Duplicates" list for Mageblood that shows how many duplicate Legacies top players have.
+- Weapons from all weapon sets are now included, instead of only the first set.
+- The usual DPS of top players' weapons no longer includes weapons with less than half the DPS of the player's strongest weapon.
+- Added animations that show what changed when you pick an ascendancy. Bars slide, rows move and the biggest changes light up.
+
+### Start tab
+
+- Added a list of features. Click one to open it.
+- The item search now also finds 27 permanent bonuses from quests and Expedition, such as Medved's Boon. Type a name or an effect, such as Spirit, to see where to get it.
+- Uniques opened from the item search now show their mods with the possible rolls. Tick a mod to search for a minimum roll.
+- The item search now shows "can't drop" next to 11 uniques that no longer drop, such as Demigod's Virtue.
+
+### Settings
+
+- Settings are now grouped under titles, and most of them have an explanation below the name.
+- Added a "Find a setting" search above the tabs. It also finds English words when the app is in another language.
+- The keys for /hideout and /exit are now on the Hotkeys tab. Other chat commands still work if you gave them a key.
+- "Clipboard delay" is now on the General tab instead of the Price check tab.
+- "Click outside the app's windows to return to the game" is now on the General tab instead of the Appearance tab.
+- "Read the game's log file" is now only on the Leveling tab, instead of on two tabs.
+- The version list and title on the About tab now stay in place while you scroll the patch notes.
+- Removed the Chat tab.
+- Removed the Help tab and the tips. Hover over a button to see what it does.
+- Removed the setting for switching stash tabs with Ctrl + mouse wheel, because the game does this itself.
+
+### Appearance
+
+- Added six darker color themes: Black and gold, Black and red, Iron, Night blue, Dark moss and Dark violet.
+- Added your own color themes. Click "New theme", then pick a name, a panel color and a highlight color.
+- Added a color picker with opacity for the shade over the game, instead of a text field for an rgba code.
+- Added click sounds. Change their volume on the Appearance tab, or mute them with the speaker button at the top of the main window.
+- Added an "Animations" setting to turn animations off.
+- "UI scale" now sets the size of all text and windows in percent, instead of a font size in pixels.
+- Changes on the Appearance tab are now saved at once, without the Save button.
+- Buttons, tick boxes, hover notes and scroll bars now have the same look in every window.
+- The Ember and Crimson themes now have different highlight colors, so they no longer look like warnings.
+
+### Languages
+
+- The price check now reads items in any supported game language, whatever language the overlay is set to.
+- Added a language button below the tabs of the main window. It replaces the language setting on the General tab and works without the Save button.
+- Added an "English item names" setting on the General tab, for a game in another language.
+- The item search on the Start tab now finds items by their English name in every language.
+- Added translations of all app texts in German, Spanish, French, Portuguese, Russian, Thai, Korean, Japanese and Traditional Chinese.
+
+### Widgets
+
+- Added a Widgets tab, where you turn each widget on or off with a tick box. A widget keeps its place and content while it is off.
+- Added a "Map times" widget that shows the time of your current map, your last map and your average.
+- Widgets now move by dragging their title bar, which also has the buttons to edit and hide them.
+- The XP tracker now shows the monster level of your area and the monster levels that give full XP, instead of "Over".
+- The XP tracker now says what is missing when it can't read the game's log file.
+
+### Fixes
+
+- Fixed Ctrl + Alt + D often not opening the price check on items with underlined words.
+- Fixed Ctrl + mouse wheel over the stash skipping a tab.
+- Fixed holding Shift + Space typing spaces into the item search.
+- Fixed Shift + Space not closing the main window while you keep holding Shift.
+- Fixed Bat Idol missing from the list of runes.
+- Fixed runes for any weapon or any shield missing on most weapons and shields.
+- Fixed wrong numbers on about 20 runes, such as Tecrod's Gaze.
+- Fixed Mageblood searches for 2 duplicates with one ticked Legacy showing belts without those duplicates.
+- Fixed the top players panel not marking the Legacies of your own Mageblood.
+- Fixed the XP tracker showing level 1 after a restart until your next level-up.
+- Fixed the XP tracker showing too much XP for characters above level 65. At level 97 in an area with monster level 81, it now shows 0.44% instead of 4.4%.
+- Fixed the game's log file not being found when the game is on another drive than C.
+- Fixed a new stopwatch starting with the time of a deleted one.
+- Fixed pictures being added to the wrong image strip.
+- Fixed tabs in the main window moving when you open another tab in German and other languages.
+- Fixed the price check not opening for some skill gems when the game is in Thai.
+
 ## 1.2.1 (2026-12-24)
 
 - The item search on the Start tab now finds the new items of patch 1.0.1: Bat Idol, Bloodbound Essence, Essence of the Sanguar, Goldshaper, Gatecrasher, Zalatl's Ire, Anoint in Blood, Toxic Residue, Scattered Fragments, Enriched Crimson Amulet and Enriched Bloodstone Amulet.
