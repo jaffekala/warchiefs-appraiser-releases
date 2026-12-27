@@ -1,3 +1,168 @@
+## 1.4.0 (2026-12-27)
+
+### Performance
+
+- The app now runs on Tauri instead of Electron.
+- The download is now 88% smaller (14 MB).
+- The installed app is now 90% smaller (43 MB).
+- The app now starts 4 times as fast (0.3 seconds).
+- The app now uses almost 40% less memory after the start (150 MB).
+- Ctrl + Alt + D now opens the price check more than 0.2 seconds sooner.
+- Removed the wait in the price check: 0.8 seconds before the price and 0.9 seconds before the listings.
+- Changing a number in an unticked row no longer repeats the search.
+
+### Prices on rewards and stash tabs
+
+- F6 now shows item prices in Ritual Favours, Runeshape Combinations and stash tabs.
+- Supported stash tabs: Currency, Essence, Runes, Fragments, Breach, Abyss, Delirium, Expedition and Ritual.
+
+### Price check
+
+- Rares now show how many of their mods top characters use together, such as 4/6.
+- Rares and uniques now have a rating from S+ to C for their rolls.
+- Uniques now show how often top characters use them, such as 12% of helmets.
+- Added a list of the better tiers of a mod. Hover over the tier of a mod to open it.
+- You can now click an item in the list to the left of the price check to price check it.
+- The list to the left of the price check now also shows all levels of essences and runes.
+- Greater and Perfect orbs now have the game's II and III on their pictures.
+- Making a filter stricter now hides listings that don't match, without a new search.
+- Implicits and mods with the same effect are now added up in one row.
+- Mods no longer start ticked when your roll is in the lowest 5% of top characters' rolls.
+- Mods that top characters rarely combine with your item's other mods no longer start ticked.
+- Charms, flasks and skill gems that have no quality now have a quality filter.
+- Physical DPS now starts ticked on daggers and talismans.
+- Mods with two numbers now show both instead of their average.
+- Item pictures in the comparison window are now inside the item cards.
+- The listed item in the comparison window now shows its runes in the sockets.
+- The comparison window now marks fractured mods from the Reforging Bench with "CoW" on all items, not only on Bloodforged ones.
+- Currency Exchange items now show their trade volume in Divine Orbs instead of the number sold.
+- Prices below 1 are now decimals such as 0.2 instead of fractions such as 1/5.
+- The price check now always opens next to the inventory, also for items in the stash.
+- The price check now says when the trade site is down or there is no connection.
+- Scrolling no longer changes the numbers in the price check and the regex builder for Waystones.
+- Removed the line that showed how many rares of top characters have all the ticked mods.
+- Removed the "Untick a mod to find more." message.
+
+### Top characters panel
+
+- The top players panel is now called the top characters panel.
+- The panel now uses the gear of 5,391 top characters instead of 4,507.
+- Hybrid mods, such as "% Armour + Flat Armour", are now listed as one mod instead of two.
+- DPS and defences in the panel are now shown at 20% quality, also for items with more.
+- Rolls of your rings, amulets and jewels are now shown without their catalyst bonus.
+
+### Currency flips
+
+- Flips on the "Pairs and flips" page are now calculated with whole items only.
+
+### Widgets
+
+- The Notepad now stays visible while you play.
+- The Notepad can now be resized by dragging its bottom right corner.
+- The image strip can now open with a hotkey or stay visible while you play.
+- The image strip now accepts pictures up to 50 MB instead of 16 MB.
+- The XP tracker now says "best at" instead of "full at" next to the monster levels.
+- The stopwatch and Map times now keep their times when the app updates.
+
+### Main window and updates
+
+- The app now shrinks by itself when the game window is smaller than 1920x1080.
+- "Settings/League" in the tray menu now opens the settings in their own window.
+- Large updates can now install while the game is open.
+- Unsaved changes in the settings are no longer lost when you price check an item.
+- The Stash searches tab now has an "Item rarity" search instead of "Additional packs".
+
+### Fixes for the price check
+
+- Fixed some runes on your item showing as empty sockets or showing twice.
+- Fixed wrong search results for mods with "less" or "reduced".
+- Fixed weapon searches leaving out items with the same DPS as yours.
+- Fixed crossbow searches leaving out items with the same reload time as yours.
+- Fixed searches for the unique crossbow Redemption never finding listings.
+- Fixed the "Base item" tab adding another mod's roll to the fractured mod in the search.
+- Fixed Mageblood searches for 3 duplicates showing belts without them.
+- Fixed searches leaving out some quarterstaves with Daze and some Overseer Tablets with additional Shrines.
+- Fixed your own listings not being highlighted when you type your account name without the number.
+- Fixed listings disappearing after an error while sorting them or loading more.
+- Fixed cheaper listings of the same seller being hidden when you sort by another column than the price.
+- Fixed "Gone" and "in demand" not being visible when the seller column is shown.
+- Fixed the "Runes" and "Quality" buttons not working while the trade site is open.
+- Fixed the comparison window closing when more listings are loaded.
+- Fixed "Matched" showing a number when all listings were already sold.
+- Fixed listings with several granted skills showing the lowest number of skill sockets instead of the highest.
+- Fixed the "Listed" column being cut off for skill gems.
+- Fixed the price check going off the screen on small screens or with a high UI scale.
+- Fixed "Can't find" showing to the left of the price check for a few items, such as Kulemak's Dominion.
+
+### Fixes for the Runes and Quality windows
+
+- Fixed the "Quality" window adding the bonus of your own catalyst twice.
+- Fixed the "Runes" window ignoring mods that make runes stronger.
+- Fixed the "Runes" window needing "Reset" to remove a socket-bound rune.
+- Fixed the price check freezing with Passion of Aldur in two sockets.
+- Fixed Citaqualotl's Soul Core of Foulness not adding its Chaos damage to the DPS.
+- Fixed Ward Runes not adding Runic Ward to armour that has none.
+- Fixed wrong numbers for Legacy of Hoghunt and Legacy of Aegis Aurora.
+- Fixed searches finding nothing with a Soul Core of Azcapa on a weapon.
+
+### Fixes for the top characters panel
+
+- Fixed attribute percentages leaving out rings with two attributes.
+- Fixed magic items being included in the percentage of rares.
+- Fixed Martial Artists with Fists of Stone being shown without gloves.
+- Fixed Block chance on shields and Runic Ward on armour missing from the mods.
+- Fixed many mods of Time-Lost jewels being listed twice with too low percentages.
+
+### Fixes for prices and leagues
+
+- Fixed prices that were too low for stacks worth 1 Divine Orb or more.
+- Fixed currency prices older than three hours being shown as current.
+- Fixed private leagues showing the prices of the league that was selected before.
+- Fixed a private league changing to the public league when its name ends with a space.
+- Fixed the app staying on Standard when a new league starts.
+- Fixed price checks needing a click on "Retry" when the app was started without internet.
+- Fixed items and mods from a new patch needing a restart of the app.
+
+### Fixes for hotkeys and the overlay
+
+- Fixed Ctrl + Alt + D sometimes also pressing D in the game.
+- Fixed hotkeys being set to the wrong key on French, German and Finnish keyboards.
+- Fixed hotkeys on Insert, End, Page Up, Page Down and the arrow keys ignoring every second press.
+- Fixed /hideout sending your last copied text to the chat.
+- Fixed "Restore the clipboard" saving copied passwords in the clipboard history of Windows.
+- Fixed chat commands opening a whisper when their hotkey uses the right Ctrl key.
+- Fixed an invisible overlay blocking all clicks and keys.
+- Fixed the overlay staying visible when you leave the game.
+
+### Fixes for the settings and widgets
+
+- Fixed the app starting with the default settings when another program has the settings file open.
+- Fixed a running stopwatch disappearing when you save the settings.
+- Fixed number fields in the settings showing a different number than the app uses.
+- Fixed hotkey fields still saying "Press the keys" after you press a key.
+- Fixed removing a mark on the Map check tab also removing it from your other profiles.
+- Fixed seven mods missing from the list on the Map check tab, such as additional Abysses.
+- Fixed the regex builder for Waystones also excluding slower players when you exclude faster monsters.
+- Fixed "Map times" counting a map twice when you visit another map in between.
+- Fixed the XP tracker showing the wrong monster level in the Simulacrum and in maps with a hideout.
+- Fixed the XP tracker freezing the overlay when you type a level such as 90.5.
+- Fixed the XP tracker losing your level when the app updates.
+- Fixed the game's log file not being found when the app starts before the game creates it.
+
+### Fixes for other languages
+
+- Fixed about 400 item names and more than 200 mods not being recognized.
+- Fixed 26 mods saying "increased" instead of "reduced".
+- Fixed Chaos damage missing from the DPS of weapons.
+- Fixed items with the same name being mixed up, such as three swords in German.
+- Fixed the Start tab only finding pasted items in the language of the last copied item.
+- Fixed "Copy stash search" copying the wrong name when "English item names" is on.
+- Thai: fixed the price check not opening for items with a fractured, desecrated or crafted mod.
+- French and Japanese: fixed prefixes, suffixes and tiers not being shown.
+- French: fixed shields, bucklers and spears showing an unknown mod.
+- Russian: fixed corrupted items not being recognized.
+- Korean: fixed the XP tracker staying at the old level after a level-up.
+
 ## 1.3.0 (2026-12-25)
 
 ### Currency tab
