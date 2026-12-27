@@ -1,3 +1,50 @@
+## 1.4.1 (2026-12-27)
+
+### Prices on the game screen
+
+- F6 now shows the price of each currency stack in the inventory and in quad stash tabs, and their total value.
+- The F6 hotkey is now called "Show prices on screen" instead of "Ritual reward prices".
+
+### Price check
+
+- The price check now shows your item's name and picture instead of the "Runes" button. Click the picture to try other runes.
+- Added arrows to the min and max boxes that change the number by 1. Hover over a mod to see them.
+- Magic items are now only compared with other magic items. Untick "Magic" to include rares.
+- The "Base item" tab is now called "Single mods".
+- The "Single mods" tab no longer ticks the exact base and the item level.
+- The "Single mods" tab now also shows for corrupted items and rares with six mods.
+- The "Trade" buttons now open the new trade site, pathofexile2.com, if your language is English.
+- Added a panel that shows what every random effect of Rite of Passage, Mageblood and Pale Sovereign's Demand does.
+- The top characters panel now also shows charms.
+- The search on the Start tab now finds Azmeri Spirits, Legacies and affinities by name.
+- Price checks from the Start tab can now search for the Azmeri Spirits of Rite of Passage and the Legacies of Mageblood.
+- Mods now only count as used together when at least three top characters have them on the same item.
+- The number of mods that top characters use together is now out of all mod slots, such as 4/6 instead of 4/4.
+- Magic items, Bucklers, Targes and Crest Shields now also show how many of their mods top characters use together.
+- Magic items now also have a rating for their rolls.
+- The rating of a rare's rolls, such as S+, now only depends on the tiers of its mods.
+- Mods that the app doesn't know now say "Unknown mod" instead of "Not recognized modifier".
+- The "Duplicates" of Mageblood in the top characters panel are now numbers instead of words such as "twice".
+- Removed the crossed-out eyes next to the mods of Waystones.
+
+### Currency prices
+
+- Added a "Volume / hour" column to the "Most traded" list.
+- The "Most traded" list now includes Mirrors of Kalandra and Hinekora's Locks.
+
+### Settings
+
+- Added "Show pre-releases" to the About tab. Tick it to see and install versions before their release.
+- The highlight color of the "Stock gray" and "Iron" themes is now blue.
+
+### Fixes
+
+- Fixed the rolls of every jewel being rated S+.
+- Fixed the prices of cheap currency stacks and the total value of stash tabs sometimes being too high.
+- Fixed some stacks in stash tabs, such as Divine Orbs, showing "?" instead of a price.
+- Fixed some Mageblood searches by Legacies and duplicates finding the wrong belts or none.
+- Fixed the mouse pointer disappearing over a number box after you clicked it.
+
 ## 1.4.0 (2026-12-27)
 
 ### Performance
