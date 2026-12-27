@@ -1,6 +1,6 @@
 # Warchief's Appraiser
 
-A price-check overlay for Path of Exile 2 on Windows. Hover an item, press `Ctrl + D`, and see what similar items are listed for and which mods top players use in that slot.
+A price-check overlay for Path of Exile 2 on Windows. Hover an item, press `Ctrl + D`, and see what similar items are listed for and which mods top characters use in that slot.
 
 This page holds the installers. The app looks here for new versions.
 
@@ -17,7 +17,7 @@ The app doesn't read the game's memory. It presses keys in the game only when yo
 
 ## Updates
 
-New versions arrive by themselves. Most load while the app is running. Some are installed when you close it. Settings > About shows which version you have.
+The app updates automatically. You can turn this off in Settings > About, where you also see your version.
 
 ## Credits
 
