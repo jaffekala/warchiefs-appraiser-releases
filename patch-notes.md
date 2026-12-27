@@ -1,3 +1,32 @@
+## 1.4.2 (2026-12-27)
+
+### Prices on the game screen
+
+- F6 prices now stay on the screen while you move items out of a stash tab or the inventory.
+- F6 is now about 4 times as fast in a full quad stash tab.
+- F6 prices now appear one after another from the top instead of all at once.
+- Hovering over a currency stack no longer hides all F6 prices, only those behind the tooltip.
+- F6 now makes a click sound.
+
+### Price check
+
+- Searches with more than 10,000 matches now show "Prices may be wrong, add filters".
+- Searches with more than 10,000 matches now have a button to search below the cheapest price found, such as "Search under 8 chaos".
+- Revives and rarity, such as "Rarity: Rare", now start ticked for Waystones.
+- Added a menu to search for normal, magic or rare Waystones.
+- The comparison window now also shows the revives and bonuses of your Waystone, such as pack size.
+
+### Updates
+
+- The list of versions in the About tab now shows the time of each release.
+
+### Fixes
+
+- Fixed some uniques, such as Rise of the Phoenix, showing "?" instead of a price in Ritual Favours.
+- Fixed some stacks in stash tabs, such as 215 Divine Orbs, showing "?" instead of a price.
+- Fixed the price range next to "Seen before" disappearing when you make a filter stricter.
+- Fixed wrong pictures of 23 items, such as Whisper of the Brotherhood and Falchion.
+
 ## 1.4.1 (2026-12-27)
 
 ### Prices on the game screen
