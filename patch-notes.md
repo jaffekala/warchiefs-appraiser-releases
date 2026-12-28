@@ -1,3 +1,50 @@
+## 1.4.3 (2026-12-29)
+
+### Price check
+
+- F6 now shows the tier and rolls of each mod you can pick in the Well of Souls, with the rolls of T1 above them.
+- Price checks from the Start tab can now search for the random mods of uniques, such as Morior Invictus. Click "Add a mod" to pick one.
+- You can pick random mods for these uniques from the Start tab: Against the Darkness, Atziri's Splendour, Controlled Metamorphosis, Cursecarver, Darkness Enthroned, Flesh Crucible, From Nothing, Grip of Kulemak, Heart of the Well, Heroic Tragedy, Loreweave, Megalomaniac, Morior Invictus, Prism of Belief, Split Personality, The Unborn Lich, The Watcher in the Dark and Undying Hate.
+- Price checks from the Start tab can now search for mods from a Vaal Cultivation Orb on 51 uniques, such as Soul Mantle.
+- Price checks of Mageblood from the Start tab now have an "Add a mod" field for its Legacies instead of a list of all 14.
+- The "Corrupted" filter now has the buttons "Any", "No" and "Yes" instead of the "Not Corrupted" tick box.
+- Listings that the app can't read now show "Listing couldn't be read" instead of being left out of the price check.
+- Price checks and F6 now show "1 div" for stacks worth 0.94 to 1.06 Divine Orbs, instead of prices such as "299 exalted".
+- Added a "Smaller search" button for searches that are too complex for the trade site.
+- Price checks of rares that started with one or two ticked filters now start with up to three.
+- Hovering over "Mod combination" now shows the exact mods, such as "Increased Evasion Rating" instead of "Increased Defences".
+- The top characters panel now lists prefixes and suffixes separately for Heart of the Well and The Unborn Lich.
+
+### Main window
+
+- The Currency tab now shows a dash instead of a Divine price when fewer than 10 Divine Orbs were paid for an item in the last full hour. Chaos and Exalted prices work the same way.
+- The app now shows why it can't start, such as a missing file.
+
+### Fixes
+
+- Fixed rewards with a gold or silver frame, such as Omen of Whittling, showing "?" instead of a price in Ritual Favours.
+- Fixed items with empty rune sockets, such as Bluetongue, showing "?" instead of a price in Ritual Favours.
+- Fixed desecrated mods missing from the roll rating of uniques, such as Heart of the Well.
+- Fixed wrong mod names when you hover over the roll rating of a unique.
+- Fixed F6 prices staying on the screen after you close the stash with a controller.
+- Fixed F6 showing a wrong price or no price for some stacks in quad stash tabs, such as Greater Exalted Orbs.
+- Fixed F6 showing "?" instead of a price for some stacks in stash tabs, such as 45 Artificer's Orbs.
+- Fixed F6 pricing 1000 Verisium in the inventory as if it were 100.
+- Fixed the old F6 price staying on a stack after you Ctrl + click more orbs onto it.
+- Fixed F6 showing a total value of 0.0 for stash tabs worth very little.
+- Fixed the "Search under" price limit disappearing when you pick another rune.
+- Fixed Waystone price checks finding nothing when you empty the tier box.
+- Fixed the "Mod combination" count being off by 1 for some rares with mods such as "+15 to Strength and Dexterity".
+- Fixed the comparison window showing wrong attacks per second for fast daggers, such as 2.30 instead of 2.39.
+- Fixed price checks from the Start tab finding nothing for uniques that are always corrupted, such as Megalomaniac.
+- Fixed searches that include both corrupted and uncorrupted items leaving out items that are corrupted twice.
+- Fixed price checks missing some listings for five mods, such as "Allocates Devastation".
+- Fixed Megalomaniac showing anointing costs that cut off the names of its notables.
+- Fixed Grand Spectrum Emeralds and Sapphires showing the mod of the Ruby in price checks from the Start tab.
+- Fixed Clear Skies, Eventide Petals and Wraeclast Besieged showing ranges such as "(20--10)% reduced Pack Size" instead of "(-20-10)% increased Pack Size" in price checks from the Start tab.
+- Languages other than English: fixed wrong mods on some uniques opened from the Start tab search.
+- Spanish and Portuguese: fixed PoE2DB links opening an error page.
+
 ## 1.4.2 (2026-12-27)
 
 ### Prices on the game screen
