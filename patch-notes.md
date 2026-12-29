@@ -1,3 +1,34 @@
+## 1.4.4 (2026-12-29)
+
+### Top characters panel
+
+- Updated the gear of 745 characters in the top characters panel.
+- The top characters panel now uses the gear of 5,161 top characters instead of 5,391.
+- Added traps and Prospero's Coins to the top characters panel, and the mod combination and rolls rating to traps, axes and flails.
+
+### Prices on the game screen
+
+- Improved how F6 reads item counts in stash tabs by also checking their brightness.
+- Fixed F6 often showing no prices in Runeshape Combinations.
+- Fixed F6 prices not lining up with the rewards in Runeshape Combinations.
+
+### Price check
+
+- Added the corrupted mods of Headhunter to the price check.
+- The price check now ticks the rarity of magic tablets and unidentified rares.
+- Price checks of unidentified uniques that the app doesn't know now search by base type.
+- Fixed price checks of 8-mod Waystones with a desecrated mod also showing Waystones with fewer mods.
+
+### Other windows
+
+- The "Item info" hotkey now shows the reason when an item can't be read, instead of an empty overlay.
+- The "Map times" widget now also times Twisted Domain, The Well of Souls and castles, such as Rathmire Castle.
+- Fixed settings not being saved when you open them with "Open in Browser" in the tray menu.
+
+### Fixes
+
+- Fixed the "All mods" setting not ticking the mods of Waystones.
+
 ## 1.4.3 (2026-12-29)
 
 ### Price check
