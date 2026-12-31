@@ -1,3 +1,28 @@
+## 1.4.5 (2026-12-31)
+
+### Prices on the game screen
+
+- F6 now shows prices of the uniques at the Nameless Seer.
+- F6 now shows "No market" instead of "?" for skill gems, support gems and Verisium Pile in Runeshape Combinations.
+- F6 now shows "Random" instead of "?" for Random Currency in Runeshape Combinations.
+- F6 now shows animated dots while prices load.
+- Fixed F6 often showing "?" instead of a price in Runeshape Combinations.
+- Fixed F6 showing "?" instead of a price for support gems and some runes in the inventory.
+- Fixed F6 showing "?" instead of a price for some uniques in Ritual Favours.
+- Fixed the green F6 glow of valuable rewards not covering the whole row in Runeshape Combinations.
+- "Total value" in the F6 prices now also shows how many items have no price, such as "+ 5 ?".
+
+### Price check
+
+- The price check now also shows the name and picture of belts, quivers, rings and other non-unique gear.
+- Fixed price checks showing "Retry after 5 seconds" right after the app starts.
+- Fixed price checks and F6 sometimes overpricing cheap Currency Exchange items.
+
+### Other windows
+
+- The settings window now asks whether to save when you close it with unsaved changes.
+- Fixed "Press the keys" being cut off when you change the price check hotkey.
+
 ## 1.4.4 (2026-12-29)
 
 ### Top characters panel
