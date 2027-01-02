@@ -1,3 +1,18 @@
+## 1.4.6 (2027-01-02)
+
+### Prices on the game screen
+
+- Improved how F6 reads Ritual Favours, Runeshape Combinations, stash tabs and the inventory in HDR and when the game is very dark or bright.
+- Fixed F6 showing "?" instead of a price for some rewards in Runeshape Combinations.
+- F6 now shows "Random" instead of "?" for rewards such as Rare Unique Item in Runeshape Combinations.
+- F6 now shows "No level" instead of "?" for uncut gems without a level in Runeshape Combinations.
+- Improved how F6 reads the Well of Souls when the game is very bright.
+- Fixed F6 showing "?" instead of a price for some omens in stash tabs.
+
+### Price check
+
+- Removed the "Seen before" price below the Search button.
+
 ## 1.4.5 (2026-12-31)
 
 ### Prices on the game screen
