@@ -1,3 +1,19 @@
+## 1.4.7 (2027-01-02)
+
+### Price check
+
+- Price checks with many ticked mods now fail less often with "Search too complex".
+- Searches for Overseer Tablets no longer mix up mods that affect all maps with mods that only affect maps with powerful bosses.
+- Price checks of a corrupted Headhunter can now search for the exact monster modifier in its corrupted mod, such as "Hasted".
+- Added 19 missing Runeforged and Runemastered armour bases to the price check.
+- Added about 50 missing mods to the price check, such as "Bonded: 20% increased Parry Damage".
+- Added a "Log in" button for the trade site to Settings > Price check and next to "Search too complex". The trade site allows larger searches when you are logged in.
+
+### Top characters panel
+
+- Updated the gear of 216 characters in the top characters panel.
+- The top characters panel now uses the gear of 5,247 top characters instead of 5,161.
+
 ## 1.4.6 (2027-01-02)
 
 ### Prices on the game screen
